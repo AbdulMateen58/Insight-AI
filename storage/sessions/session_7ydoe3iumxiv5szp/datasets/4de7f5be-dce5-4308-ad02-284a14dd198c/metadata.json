@@ -1,0 +1,225 @@
+{
+  "id": "4de7f5be-dce5-4308-ad02-284a14dd198c",
+  "session_id": "session_7ydoe3iumxiv5szp",
+  "name": "ncr_ride_bookings",
+  "original_filename": "ncr_ride_bookings.csv",
+  "file_type": "csv",
+  "size_bytes": 25537048,
+  "created_at": "2026-12-11T11:24:46.728481",
+  "active_sheet": null,
+  "sheets": [],
+  "row_count": 150000,
+  "column_count": 21,
+  "columns": [
+    {
+      "name": "Date",
+      "inferred_type": "string",
+      "null_count": 0,
+      "sample_values": [
+        "2024-03-23",
+        "2024-11-29",
+        "2024-08-23"
+      ]
+    },
+    {
+      "name": "Time",
+      "inferred_type": "string",
+      "null_count": 0,
+      "sample_values": [
+        "12:29:38",
+        "18:01:39",
+        "08:56:10"
+      ]
+    },
+    {
+      "name": "Booking ID",
+      "inferred_type": "string",
+      "null_count": 0,
+      "sample_values": [
+        "\"CNR5884300\"",
+        "\"CNR1326809\"",
+        "\"CNR8494506\""
+      ]
+    },
+    {
+      "name": "Booking Status",
+      "inferred_type": "string",
+      "null_count": 0,
+      "sample_values": [
+        "No Driver Found",
+        "Incomplete",
+        "Completed"
+      ]
+    },
+    {
+      "name": "Customer ID",
+      "inferred_type": "string",
+      "null_count": 0,
+      "sample_values": [
+        "\"CID1982111\"",
+        "\"CID4604802\"",
+        "\"CID9202816\""
+      ]
+    },
+    {
+      "name": "Vehicle Type",
+      "inferred_type": "string",
+      "null_count": 0,
+      "sample_values": [
+        "eBike",
+        "Go Sedan",
+        "Auto"
+      ]
+    },
+    {
+      "name": "Pickup Location",
+      "inferred_type": "string",
+      "null_count": 0,
+      "sample_values": [
+        "Palam Vihar",
+        "Shastri Nagar",
+        "Khandsa"
+      ]
+    },
+    {
+      "name": "Drop Location",
+      "inferred_type": "string",
+      "null_count": 0,
+      "sample_values": [
+        "Jhilmil",
+        "Gurgaon Sector 56",
+        "Malviya Nagar"
+      ]
+    },
+    {
+      "name": "Avg VTAT",
+      "inferred_type": "float",
+      "null_count": 10500,
+      "sample_values": [
+        4.9,
+        13.4,
+        13.1
+      ]
+    },
+    {
+      "name": "Avg CTAT",
+      "inferred_type": "float",
+      "null_count": 48000,
+      "sample_values": [
+        14.0,
+        25.8,
+        28.5
+      ]
+    },
+    {
+      "name": "Cancelled Rides by Customer",
+      "inferred_type": "float",
+      "null_count": 139500,
+      "sample_values": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Reason for cancelling by Customer",
+      "inferred_type": "string",
+      "null_count": 139500,
+      "sample_values": [
+        "Driver is not moving towards pickup location",
+        "Driver is not moving towards pickup location",
+        "Driver asked to cancel"
+      ]
+    },
+    {
+      "name": "Cancelled Rides by Driver",
+      "inferred_type": "float",
+      "null_count": 123000,
+      "sample_values": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Driver Cancellation Reason",
+      "inferred_type": "string",
+      "null_count": 123000,
+      "sample_values": [
+        "Personal & Car related issues",
+        "Customer related issue",
+        "Customer related issue"
+      ]
+    },
+    {
+      "name": "Incomplete Rides",
+      "inferred_type": "float",
+      "null_count": 141000,
+      "sample_values": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "Incomplete Rides Reason",
+      "inferred_type": "string",
+      "null_count": 141000,
+      "sample_values": [
+        "Vehicle Breakdown",
+        "Other Issue",
+        "Vehicle Breakdown"
+      ]
+    },
+    {
+      "name": "Booking Value",
+      "inferred_type": "float",
+      "null_count": 48000,
+      "sample_values": [
+        237.0,
+        627.0,
+        416.0
+      ]
+    },
+    {
+      "name": "Ride Distance",
+      "inferred_type": "float",
+      "null_count": 48000,
+      "sample_values": [
+        5.73,
+        13.58,
+        34.02
+      ]
+    },
+    {
+      "name": "Driver Ratings",
+      "inferred_type": "float",
+      "null_count": 57000,
+      "sample_values": [
+        4.9,
+        4.6,
+        4.1
+      ]
+    },
+    {
+      "name": "Customer Rating",
+      "inferred_type": "float",
+      "null_count": 57000,
+      "sample_values": [
+        4.9,
+        5.0,
+        4.3
+      ]
+    },
+    {
+      "name": "Payment Method",
+      "inferred_type": "string",
+      "null_count": 48000,
+      "sample_values": [
+        "UPI",
+        "Debit Card",
+        "UPI"
+      ]
+    }
+  ]
+}

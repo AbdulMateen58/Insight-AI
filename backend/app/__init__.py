@@ -1,0 +1,1 @@
+"""InsightAI backend application package."""
